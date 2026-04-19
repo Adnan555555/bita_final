@@ -1,0 +1,49 @@
+name: bita_app
+description: "Bita — Mentalismo AI Assistant for Live Shows"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # HTTP & API
+  http: ^1.2.1
+  intl:
+
+  # Speech Recognition
+  speech_to_text: ^7.0.0
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Text-to-Speech
+  flutter_tts: ^4.0.2
+
+  # Local Storage
+  shared_preferences: ^2.2.3
+
+  # State Management
+  provider: ^6.1.2
+
+  # Icons
+  iconsax: ^0.0.8
+
+  # Utilities
+  uuid: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
